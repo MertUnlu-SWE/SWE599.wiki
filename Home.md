@@ -28,6 +28,6 @@ Evaluate the generated videos using metrics such as:
 | 4    | Set up the GAN model (SimSwap)                             | 07.04.2025   |
 | 5    | Train and test the model with sample videos                          | 14.04.2025   |
 | 6    | Submit progress report (system description, design, initial results)| 20.04.2025   |
-| 7    | Generate realistic fake videos and evaluate performance (SSIM, etc.)| 28.04.2025   |
-| 8    | Finalize report summarizing methodology and results                  | 05.05.2025   |
-| 9    | Submit final report and demo (Poster session participation)         | 18.05.2025   |
+| 7    | Generate realistic fake videos and evaluate performance (SSIM, etc.)| 05.05.2025   |
+| 8    | Finalize report summarizing methodology and results                  | 18.05.2025   |
+| 9    | Submit final report and demo (Poster session participation)         | 25.05.2025   |
